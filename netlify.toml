@@ -1,0 +1,12 @@
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "20.9.0"
+
+[functions]
+  directory = ".next/server/api"
+
+[[plugins]]
+  package = "@netlify/nextjs"

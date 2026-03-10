@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --color-arreiou-red: #E21F3A;
+  --color-arreiou-yellow: #FDB913;
+  --color-arreiou-dark: #333333;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-arreiou-red text-white px-4 py-2 rounded-md hover:bg-red-700 transition-colors;
+  }
+  .btn-secondary {
+    @apply bg-arreiou-yellow text-arreiou-dark px-4 py-2 rounded-md hover:bg-yellow-500 transition-colors font-bold;
+  }
+}
